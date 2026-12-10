@@ -1,58 +1,58 @@
 {
-  "updated_at": "2026-12-10 21:04",
+  "updated_at": "2026-12-11 00:04",
   "items": [
     {
       "name": "紫金矿业",
       "symbol": "601899.SS",
       "currency": "¥",
-      "price": 25.16,
-      "change_pct": 1.45,
-      "as_of": "12-10",
+      "price": 24.8,
+      "change_pct": -0.2,
+      "as_of": "12-09",
       "stale": false
     },
     {
       "name": "特变电工",
       "symbol": "600089.SS",
       "currency": "¥",
-      "price": 18.2,
-      "change_pct": 0.61,
-      "as_of": "12-10",
+      "price": 18.09,
+      "change_pct": 0.11,
+      "as_of": "12-09",
       "stale": false
     },
     {
       "name": "佰金生命",
       "symbol": "1466.HK",
       "currency": "HK$",
-      "price": 1.39,
-      "change_pct": -2.8,
-      "as_of": "12-10",
+      "price": 1.43,
+      "change_pct": -4.67,
+      "as_of": "12-09",
       "stale": false
     },
     {
       "name": "SPCX",
       "symbol": "SPCX",
       "currency": "$",
-      "price": 137.98,
-      "change_pct": 2.11,
-      "as_of": "12-09",
+      "price": 138.82,
+      "change_pct": 0.61,
+      "as_of": "12-10",
       "stale": false
     },
     {
       "name": "INTC",
       "symbol": "INTC",
       "currency": "$",
-      "price": 57.55,
-      "change_pct": 3.97,
-      "as_of": "12-09",
+      "price": 54.45,
+      "change_pct": -5.39,
+      "as_of": "12-10",
       "stale": false
     },
     {
       "name": "AMPX",
       "symbol": "AMPX",
       "currency": "$",
-      "price": 7.49,
-      "change_pct": 6.85,
-      "as_of": "12-09",
+      "price": 7.52,
+      "change_pct": 0.4,
+      "as_of": "12-10",
       "stale": false
     }
   ]

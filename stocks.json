@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14 15:04",
+  "updated_at": "2026-12-14 18:04",
   "items": [
     {
       "name": "紫金矿业",
       "symbol": "601899.SS",
       "currency": "¥",
-      "price": 24.94,
-      "change_pct": 0.73,
+      "price": 25.0,
+      "change_pct": 0.97,
       "as_of": "12-14",
       "stale": false
     },
@@ -14,8 +14,8 @@
       "name": "特变电工",
       "symbol": "600089.SS",
       "currency": "¥",
-      "price": 18.55,
-      "change_pct": 2.15,
+      "price": 18.57,
+      "change_pct": 2.26,
       "as_of": "12-14",
       "stale": false
     },

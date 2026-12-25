@@ -1,10 +1,10 @@
 {
-  "remaining_pct": 30,
-  "used_pct": 70,
+  "remaining_pct": 28,
+  "used_pct": 72,
   "reset": "12月25日 10:21",
   "reset_iso": "2026-12-25T10:21:00+08:00",
   "extra_used_pct": 1,
   "extra_left": "30B",
-  "updated_at": "2026-12-25 05:39",
+  "updated_at": "2026-12-25 08:39",
   "plan": "免费版"
 }

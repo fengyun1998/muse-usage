@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25 12:04",
+  "updated_at": "2026-12-25 15:04",
   "items": [
     {
       "name": "紫金矿业",
       "symbol": "601899.SS",
       "currency": "¥",
-      "price": 24.91,
-      "change_pct": -0.6,
+      "price": 24.98,
+      "change_pct": -0.32,
       "as_of": "12-25",
       "stale": false
     },

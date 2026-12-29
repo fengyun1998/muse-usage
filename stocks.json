@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:04",
+  "updated_at": "2026-12-30 03:04",
   "items": [
     {
       "name": "紫金矿业",
@@ -32,8 +32,8 @@
       "name": "SPCX",
       "symbol": "SPCX",
       "currency": "$",
-      "price": 157.46,
-      "change_pct": 1.94,
+      "price": 155.84,
+      "change_pct": 0.89,
       "as_of": "12-29",
       "stale": false
     },
@@ -41,8 +41,8 @@
       "name": "INTC",
       "symbol": "INTC",
       "currency": "$",
-      "price": 57.69,
-      "change_pct": -1.27,
+      "price": 57.61,
+      "change_pct": -1.42,
       "as_of": "12-29",
       "stale": false
     },
@@ -50,8 +50,8 @@
       "name": "AMPX",
       "symbol": "AMPX",
       "currency": "$",
-      "price": 8.37,
-      "change_pct": 1.09,
+      "price": 8.18,
+      "change_pct": -1.27,
       "as_of": "12-29",
       "stale": false
     }

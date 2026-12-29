@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29 15:04",
+  "updated_at": "2026-12-29 18:04",
   "items": [
     {
       "name": "紫金矿业",
       "symbol": "601899.SS",
       "currency": "¥",
-      "price": 24.54,
-      "change_pct": -0.16,
+      "price": 24.5,
+      "change_pct": -0.33,
       "as_of": "12-29",
       "stale": false
     },
@@ -14,8 +14,8 @@
       "name": "特变电工",
       "symbol": "600089.SS",
       "currency": "¥",
-      "price": 17.42,
-      "change_pct": -2.68,
+      "price": 17.4,
+      "change_pct": -2.79,
       "as_of": "12-29",
       "stale": false
     },
@@ -23,8 +23,8 @@
       "name": "佰金生命",
       "symbol": "1466.HK",
       "currency": "HK$",
-      "price": 1.41,
-      "change_pct": 4.44,
+      "price": 1.38,
+      "change_pct": 2.22,
       "as_of": "12-29",
       "stale": false
     },
